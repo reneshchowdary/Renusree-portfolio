@@ -56,16 +56,34 @@ const ContactForm = () => {
         setSubmitStatus("idle");
 
         try {
-            // Simulate API call - Replace with your actual endpoint
-            await new Promise((resolve) => setTimeout(resolve, 1500));
-            
-            // For now, just open email client
-            const mailtoLink = `mailto:Reneshnaidu.para@gmail.com?subject=Portfolio Contact from ${encodeURIComponent(formData.name)}&body=${encodeURIComponent(formData.message)}%0A%0AFrom: ${encodeURIComponent(formData.email)}`;
-            window.location.href = mailtoLink;
+            // Using Web3Forms API to send emails directly
+            const response = await fetch("https://api.web3forms.com/submit", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json",
+                    Accept: "application/json",
+                },
+                body: JSON.stringify({
+                    access_key: process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY,
+                    name: formData.name,
+                    email: formData.email,
+                    message: formData.message,
+                    subject: `Portfolio Contact from ${formData.name}`,
+                    from_name: "Portfolio Contact Form",
+                    to_email: "renusree.kolluri@gmail.com",
+                }),
+            });
 
-            setSubmitStatus("success");
-            setFormData({ name: "", email: "", message: "" });
+            const result = await response.json();
+
+            if (result.success) {
+                setSubmitStatus("success");
+                setFormData({ name: "", email: "", message: "" });
+            } else {
+                throw new Error("Failed to send message");
+            }
         } catch (error) {
+            console.error("Error sending message:", error);
             setSubmitStatus("error");
         } finally {
             setIsSubmitting(false);

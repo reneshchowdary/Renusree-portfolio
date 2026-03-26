@@ -54,7 +54,7 @@ const Navbar = () => {
 
                 {/* Center - Email */}
                 <a
-                    href="mailto:Reneshnaidu.para@gmail.com"
+                    href="mailto:renusree.kolluri@gmail.com"
                     style={{
                         fontSize: "13px",
                         color: "var(--text-muted)",
@@ -63,7 +63,7 @@ const Navbar = () => {
                     }}
                     className="nav-email"
                 >
-                    Reneshnaidu.para@gmail.com
+                    renusree.kolluri@gmail.com
                 </a>
 
                 {/* Right Nav Links */}
@@ -88,8 +88,8 @@ const Navbar = () => {
                     
                     {/* Resume Button in Navbar */}
                     <a
-                        href="/Renesh_Naidu_Para_Resume.pdf"
-                        download="Renesh_Naidu_Para_Resume.pdf"
+                        href="/Renusree_SDE1.pdf"
+                        download="Renusree_Kolluri_Resume.pdf"
                         target="_blank"
                         rel="noopener noreferrer"
                         style={{
@@ -144,7 +144,7 @@ const Navbar = () => {
             >
                 {/* GitHub */}
                 <a
-                    href="https://github.com/reneshchowdary"
+                    href="https://github.com/KolluriRenusree"
                     target="_blank"
                     rel="noopener noreferrer"
                     style={{ color: "var(--text-muted)", transition: "color 0.2s" }}
@@ -159,7 +159,7 @@ const Navbar = () => {
 
                 {/* LinkedIn */}
                 <a
-                    href="https://linkedin.com/in/reneshnaidu"
+                    href="https://linkedin.com/in/renusree-kolluri"
                     target="_blank"
                     rel="noopener noreferrer"
                     style={{ color: "var(--text-muted)", transition: "color 0.2s" }}
@@ -187,7 +187,7 @@ const Navbar = () => {
 
                 {/* Email */}
                 <a
-                    href="mailto:Reneshnaidu.para@gmail.com"
+                    href="mailto:renusree.kolluri@gmail.com"
                     style={{ color: "var(--text-muted)", transition: "color 0.2s" }}
                     onMouseEnter={(e) => (e.currentTarget.style.color = "var(--accent)")}
                     onMouseLeave={(e) => (e.currentTarget.style.color = "var(--text-muted)")}

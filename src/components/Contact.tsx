@@ -74,8 +74,8 @@ const Contact = () => {
                         lineHeight: "1.7",
                     }}
                 >
-                    Open for opportunities in Backend Engineering, Systems Architecture,
-                    and High-Performance Infrastructure.
+                    Open for opportunities in Backend Development (Java), SDE-1 roles,
+                    and building scalable REST APIs with Spring Boot.
                 </p>
 
                 {/* Contact Form */}
@@ -93,7 +93,7 @@ const Contact = () => {
                     }}
                 >
                     <a
-                        href="mailto:Reneshnaidu.para@gmail.com"
+                        href="mailto:renusree.kolluri@gmail.com"
                         style={{
                             padding: "16px 48px",
                             borderRadius: "8px",
@@ -121,7 +121,7 @@ const Contact = () => {
                         Say Hello →
                     </a>
                     <a
-                        href="mailto:Reneshnaidu.para@gmail.com"
+                        href="mailto:renusree.kolluri@gmail.com"
                         style={{
                             padding: "16px 48px",
                             borderRadius: "8px",
@@ -157,9 +157,9 @@ const Contact = () => {
                     }}
                 >
                     {[
-                        { label: "LinkedIn", href: "https://linkedin.com/in/reneshnaidu" },
-                        { label: "GitHub", href: "https://github.com/reneshchowdary" },
-                        { label: "Email", href: "mailto:Reneshnaidu.para@gmail.com" },
+                        { label: "LinkedIn", href: "https://linkedin.com/in/renusree-kolluri" },
+                        { label: "GitHub", href: "https://github.com/KolluriRenusree" },
+                        { label: "Email", href: "mailto:renusree.kolluri@gmail.com" },
                     ].map((link) => (
                         <a
                             key={link.label}

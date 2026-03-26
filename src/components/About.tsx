@@ -4,39 +4,39 @@ import React, { useState } from "react";
 
 const roles = [
     {
-        title: "SYSTEMS ENGINEER",
-        subtitle: "High-performance infrastructure & observability",
+        title: "BACKEND DEVELOPER",
+        subtitle: "REST APIs & Spring Boot applications",
         description:
-            "Building and optimizing low-latency, high-availability systems using C++ and Linux. Deep expertise in transaction processing, embedded data collection, and real-time system monitoring.",
+            "Building scalable backend services using Java and Spring Boot. Focused on designing clean REST APIs, implementing secure authentication, and creating maintainable layered architectures for real-world applications.",
         bullets: [
-            "Transaction processing with IBM CICS TX",
-            "Full EFK observability stack on OpenShift",
-            "Embedded C/C++ data collectors for system metrics",
-            "Real-time performance diagnostics",
+            "REST API design with Spring Boot",
+            "JWT-based authentication & authorization",
+            "Layered architecture (Controller-Service-Repository)",
+            "JPA/Hibernate for data modeling",
         ],
     },
     {
-        title: "EMBEDDED DEVELOPER",
-        subtitle: "Device drivers & automotive systems",
+        title: "DATABASE DESIGNER",
+        subtitle: "Relational data modeling & optimization",
         description:
-            "Developing device drivers and low-level software for automotive and industrial applications. Proficient in ARM architectures, I2C/SPI communication, and hardware-software integration.",
+            "Designing efficient database schemas for MySQL with proper relationships and constraints. Experience in writing optimized queries, implementing pagination, and ensuring data integrity through validation.",
         bullets: [
-            "Camera module drivers (AR0820, MAX9295A)",
-            "Autonomous Driving surround recognition",
-            "Biometric access control systems",
-            "Linux kernel module development",
+            "MySQL database design & normalization",
+            "Entity relationships with JPA mappings",
+            "Query optimization & indexing",
+            "Data validation & business logic",
         ],
     },
     {
-        title: "CLOUD ARCHITECT",
-        subtitle: "Kubernetes & containerized deployments",
+        title: "API ARCHITECT",
+        subtitle: "Secure & scalable service design",
         description:
-            "Designing and deploying containerized infrastructure using Kubernetes, OpenShift, and Helm charts. Experienced in CI/CD pipelines, persistent storage, and GitOps workflows.",
+            "Creating robust backend APIs with role-based access control, input validation, and centralized exception handling. Building modular services that enable easy feature extension and maintenance.",
         bullets: [
-            "Kubernetes & OpenShift cluster management",
-            "Helm charts & Operator deployment",
-            "Filebeat sidecar log forwarding",
-            "Persistent Volume Claims for HA storage",
+            "Role-based authorization (RBAC)",
+            "Input validation & error handling",
+            "Pagination & filtering for large datasets",
+            "Modular service architecture",
         ],
     },
 ];

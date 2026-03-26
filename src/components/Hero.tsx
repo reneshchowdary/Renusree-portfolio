@@ -178,7 +178,7 @@ const Hero = () => {
                                 >
                                     <img
                                         src="/profile.jpeg"
-                                        alt="Renesh Naidu Para"
+                                        alt="Renusree Kolluri"
                                         style={{
                                             width: "100%",
                                             height: "100%",
@@ -194,7 +194,7 @@ const Hero = () => {
                                                 parent.style.display = "flex";
                                                 parent.style.alignItems = "center";
                                                 parent.style.justifyContent = "center";
-                                                parent.innerHTML = '<span style="font-size: 64px; font-weight: 800; color: var(--accent);">RN</span>';
+                                                parent.innerHTML = '<span style="font-size: 64px; font-weight: 800; color: var(--accent);">RK</span>';
                                             }
                                         }}
                                     />
@@ -250,7 +250,7 @@ const Hero = () => {
                         textShadow: "0 0 80px rgba(194, 164, 255, 0.5)",
                     }}
                 >
-                    RENESH
+                    RENUSREE
                 </h1>
                 <h1
                     style={{
@@ -268,7 +268,7 @@ const Hero = () => {
                         textTransform: "uppercase",
                     }}
                 >
-                    NAIDU PARA
+                    KOLLURI
                 </h1>
 
                 {/* Role line */}
@@ -300,7 +300,7 @@ const Hero = () => {
                             color: "var(--text)",
                         }}
                     >
-                        SYSTEMS ENGINEER
+                        BACKEND DEVELOPER
                     </span>
                     <div
                         style={{
@@ -318,7 +318,7 @@ const Hero = () => {
                             color: "var(--accent)",
                         }}
                     >
-                        C++ DEVELOPER
+                        JAVA DEVELOPER
                     </span>
                 </div>
 

@@ -27,7 +27,7 @@ const Footer = () => {
                             color: "var(--text)",
                         }}
                     >
-                        Renesh Naidu Para
+                        Renusree Kolluri
                     </span>
                     <span
                         style={{
@@ -36,7 +36,7 @@ const Footer = () => {
                             marginLeft: "12px",
                         }}
                     >
-                        Senior Software Engineer
+                        Backend Developer (Java)
                     </span>
                 </div>
 
@@ -50,7 +50,7 @@ const Footer = () => {
                         { label: "About", href: "#about" },
                         { label: "Work", href: "#work" },
                         { label: "Contact", href: "#contact" },
-                        { label: "LinkedIn", href: "https://linkedin.com/in/reneshnaidu" },
+                        { label: "LinkedIn", href: "https://linkedin.com/in/renusree-kolluri" },
                     ].map((link) => (
                         <Link
                             key={link.label}
@@ -77,7 +77,7 @@ const Footer = () => {
                         letterSpacing: "0.5px",
                     }}
                 >
-                    © 2026 Renesh Naidu Para
+                    © 2026 Renusree Kolluri
                 </div>
             </div>
         </footer>

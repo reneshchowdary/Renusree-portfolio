@@ -2,51 +2,27 @@ import React from "react";
 
 const jobs = [
     {
-        period: "Jan 2024 — Present",
-        company: "IBM Labs Bangalore",
-        role: "Senior Software Engineer",
-        project: "CICS TX",
+        period: "Apr 2024 — Jul 2024",
+        company: "SkillDzire",
+        role: "Full Stack Java Intern",
+        project: "Backend Development",
         bullets: [
-            "Core C++ component development for enterprise transaction processing",
-            "Deployed full EFK stack on OpenShift/K8s via Helm Charts & Operators",
-            "Integrated Filebeat sidecars for efficient log forwarding",
-            "Managed Persistent Volume Claims for high-availability data storage",
+            "Developed REST APIs using Spring Boot and integrated backend services with frontend systems",
+            "Worked on backend logic, database operations, and API testing using Postman",
+            "Implemented CRUD operations and business logic for various modules",
+            "Collaborated with team on full-stack application development",
         ],
     },
     {
-        period: "Dec 2021 — Dec 2023",
-        company: "OpenText Bangalore",
-        role: "Senior Software Engineer",
-        project: "Operations Agent",
+        period: "Nov 2023 — Dec 2023",
+        company: "CodSoft",
+        role: "Java Intern",
+        project: "Java Development",
         bullets: [
-            "Developed embedded C/C++ data collector for real-time system metrics",
-            "Integrated with OBM & Performance Dashboard for end-to-end visibility",
-            "Diagnosed complex performance issues on live production systems",
-            "Aggregated heterogeneous data into a unified management view",
-        ],
-    },
-    {
-        period: "Oct 2020 — Nov 2021",
-        company: "Eximius Design",
-        role: "Software Engineer",
-        project: "Autonomous Driving",
-        bullets: [
-            "Device driver development for automotive camera modules",
-            "Developed drivers for AR0820, MAX9295A, and serializer modules",
-            "Collaborated on Surround Recognition & Driver Monitoring Systems",
-            "Optimized I2C communication for sensor modules",
-        ],
-    },
-    {
-        period: "Dec 2018 — Jan 2020",
-        company: "Matrix Comsec",
-        role: "Software Developer",
-        project: "Access Control",
-        bullets: [
-            "Embedded Linux development for biometric access control systems",
-            "Implemented secure TCP/IP socket communication protocols",
-            "Optimized event storage scaling to 500,000 records",
-            "Enhanced UI responsiveness on 128×64 Dot Matrix Displays",
+            "Built Java applications focusing on OOP design principles",
+            "Implemented collections-based data processing and manipulation",
+            "Developed console-based applications with proper error handling",
+            "Practiced clean code principles and modular design patterns",
         ],
     },
 ];
@@ -76,7 +52,7 @@ const Experience = () => {
                             letterSpacing: "-1px",
                         }}
                     >
-                        My career &{" "}
+                        My internship &{" "}
                         <span style={{ color: "var(--accent)" }}>experience</span>
                     </h2>
                 </div>

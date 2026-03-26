@@ -2,121 +2,51 @@
 
 import React, { useState } from "react";
 import ProjectModal from "./ProjectModal";
-import {
-    SiKubernetes,
-    SiElasticsearch,
-    SiCplusplus,
-    SiLinux,
-    SiSocketdotio,
-    SiSqlite
-} from "react-icons/si";
-import { FaServer, FaCar, FaFingerprint } from "react-icons/fa";
+import { FaJava, FaDatabase } from "react-icons/fa";
+import { SiSpringboot } from "react-icons/si";
 
 const projects = [
     {
         num: "01",
-        title: "CICS TX Observability Suite",
-        category: "Cloud Infrastructure",
-        tools: "Kubernetes, OpenShift, Helm, Fluentd, Elasticsearch, C++",
-        icon: SiKubernetes,
-        iconColor: "#326CE5",
+        title: "Real Estate Property Listing System",
+        category: "Backend Development",
+        tools: "Java, Spring Boot, JPA, MySQL, JWT, Spring Security",
+        icon: SiSpringboot,
+        iconColor: "#6DB33F",
         description:
-            "Architected a complete observability pipeline using the EFK stack on OpenShift. Deployed via Helm charts and Operators, reducing incident resolution time by 40%.",
+            "Designed a layered backend architecture (Controller-Service-Repository) ensuring separation of concerns and maintainability. Implemented JWT-based authentication with secure token generation and validation for protected REST APIs.",
         fullDescription:
-            "Designed and implemented a comprehensive observability solution for IBM CICS TX using the EFK (Elasticsearch, Fluentd, Kibana) stack on OpenShift. The solution includes automated deployment via Helm charts and Operators, Filebeat sidecar integration for efficient log forwarding, and Persistent Volume Claims for high-availability data storage. This implementation reduced incident resolution time by 40% and improved system visibility across distributed environments.",
+            "CDAC Capstone Project - Designed a comprehensive backend system for real estate property listings using Spring Boot. The application features a clean layered architecture with proper separation of concerns, JWT-based authentication, and role-based authorization for buyer and seller operations. Implemented efficient search and filtering APIs with pagination to handle large datasets.",
         features: [
-            "Full EFK stack deployment on OpenShift/Kubernetes clusters",
-            "Helm charts and Operator-based automated deployment",
-            "Filebeat sidecar containers for efficient log forwarding",
-            "Persistent Volume Claims for HA storage configuration",
-            "Custom dashboards for real-time system monitoring",
-            "Reduced MTTR (Mean Time To Resolution) by 40%",
+            "Layered architecture (Controller-Service-Repository pattern)",
+            "JWT-based authentication with Spring Security",
+            "Role-based authorization (RBAC) for buyer/seller operations",
+            "JPA entity modeling with proper relationships and constraints",
+            "Search and filtering APIs with pagination support",
+            "Input validation and centralized exception handling",
         ],
         color: "#c2a4ff",
     },
     {
         num: "02",
-        title: "Operations Agent Collector",
-        category: "System Engineering",
-        tools: "C++17, Embedded Systems, OBM, Performance Tuning, STL",
-        icon: SiCplusplus,
-        iconColor: "#00599C",
+        title: "Mini E-Commerce Backend System",
+        category: "Backend Development",
+        tools: "Java, Spring Boot, MySQL, REST APIs",
+        icon: FaJava,
+        iconColor: "#007396",
         description:
-            "High-performance embedded data collector in C/C++ aggregating system metrics with minimal resource footprint, integrated with OBM for real-time dashboarding.",
+            "Developed backend services for product, cart, wishlist, and order workflows using REST APIs. Implemented server-side validation and business logic enforcement for order processing.",
         fullDescription:
-            "Developed a high-performance embedded data collector using modern C++17 that aggregates real-time system metrics with minimal resource overhead. The collector integrates seamlessly with Operations Bridge Manager (OBM) and Performance Dashboard for comprehensive system visibility. Optimized for low-latency data collection and efficient memory usage in production environments.",
+            "Personal Project - Built a complete e-commerce backend system with REST APIs for product management, shopping cart, wishlist, and order processing. Designed efficient database schema for relational mapping and implemented modular services enabling easy extension of features like payment and inventory management.",
         features: [
-            "Real-time system metrics collection with <1% CPU overhead",
-            "Integration with OBM and Performance Dashboard",
-            "Efficient data aggregation using STL containers",
-            "Multi-threaded architecture for concurrent data collection",
-            "Support for heterogeneous system environments",
-            "Production-grade error handling and recovery",
+            "REST APIs for product, cart, wishlist, and order management",
+            "Server-side validation and business logic enforcement",
+            "Efficient database schema design with MySQL",
+            "Modular service architecture for easy feature extension",
+            "Order processing workflow implementation",
+            "Clean code practices with proper error handling",
         ],
         color: "#a87cff",
-    },
-    {
-        num: "03",
-        title: "Automotive Camera Drivers",
-        category: "Embedded / Automotive",
-        tools: "C, Linux Kernel, I2C, AR0820, MAX9295A, MIPI CSI",
-        icon: FaCar,
-        iconColor: "#FF6B6B",
-        description:
-            "Device driver development for automotive camera modules in autonomous driving systems. Developed drivers for surround recognition and driver monitoring.",
-        fullDescription:
-            "Developed Linux kernel device drivers for automotive camera modules used in autonomous driving systems. Implemented drivers for AR0820 image sensors, MAX9295A serializers, and MIPI CSI-2 interfaces. The drivers support surround view recognition and driver monitoring systems, ensuring reliable real-time image capture and processing for safety-critical applications.",
-        features: [
-            "Linux kernel module development for camera sensors",
-            "I2C/SPI communication protocol implementation",
-            "AR0820 and MAX9295A driver development",
-            "MIPI CSI-2 interface integration",
-            "Support for surround recognition systems",
-            "Driver monitoring system integration",
-        ],
-        color: "#9070ee",
-    },
-    {
-        num: "04",
-        title: "Concurrent HTTPS Scheduler",
-        category: "Backend Core",
-        tools: "C++, Socket Programming, Multithreading, FIFO, Algorithms",
-        icon: FaServer,
-        iconColor: "#4ECDC4",
-        description:
-            "Multi-threaded web server implementing advanced scheduling algorithms to optimize request throughput and solve producer-consumer bottlenecks.",
-        fullDescription:
-            "Built a high-performance multi-threaded HTTPS web server implementing advanced scheduling algorithms including FIFO and Shortest-Job-First (SJF). The server efficiently handles concurrent requests using thread pools and solves classic producer-consumer synchronization problems. Optimized for maximum throughput while maintaining low latency for time-sensitive requests.",
-        features: [
-            "Multi-threaded architecture with thread pool management",
-            "FIFO and SJF scheduling algorithm implementation",
-            "Producer-consumer pattern with condition variables",
-            "Socket programming for HTTP/HTTPS protocols",
-            "Request queue optimization for high throughput",
-            "Comprehensive error handling and logging",
-        ],
-        color: "#7858d8",
-    },
-    {
-        num: "05",
-        title: "Biometric Access Controller",
-        category: "Embedded Linux",
-        tools: "C, TCP/IP, SQLite, Embedded Linux, Dot Matrix Display",
-        icon: FaFingerprint,
-        iconColor: "#95E1D3",
-        description:
-            "Embedded Linux firmware for biometric access control systems with secure TCP/IP protocols and optimized event storage for 500K+ records.",
-        fullDescription:
-            "Developed embedded Linux firmware for biometric access control systems handling fingerprint authentication and access management. Implemented secure TCP/IP socket communication protocols for network connectivity and optimized SQLite database operations to efficiently store and retrieve 500,000+ access events. Enhanced UI responsiveness on resource-constrained 128×64 dot matrix displays.",
-        features: [
-            "Embedded Linux firmware development",
-            "Secure TCP/IP socket communication protocols",
-            "SQLite database optimization for 500K+ records",
-            "Biometric fingerprint authentication integration",
-            "128×64 Dot Matrix Display UI optimization",
-            "Real-time event logging and access control",
-        ],
-        color: "#6040c2",
     },
 ];
 

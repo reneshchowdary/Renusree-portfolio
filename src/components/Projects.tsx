@@ -5,22 +5,16 @@ import GlassCard from "./GlassCard";
 const Projects = () => {
     const projects = [
         {
-            title: "CICS TX - EFK Stack Integration",
-            tech: ["C++", "Kubernetes", "OpenShift", "Elasticsearch", "Fluentd"],
-            description: "Implemented a fully functional EFK stack for CICS TX application observability. Developed Helm charts and Operators for simplified deployment on OpenShift/K8s clusters.",
-            role: "Backend & DevOps",
+            title: "Real Estate Property Listing System",
+            tech: ["Java", "Spring Boot", "JPA", "MySQL", "JWT", "Spring Security"],
+            description: "Designed a layered backend architecture with Controller-Service-Repository pattern. Implemented JWT-based authentication, role-based authorization for buyer/seller operations, and built search/filtering APIs with pagination for efficient data handling.",
+            role: "CDAC Capstone Project",
         },
         {
-            title: "Operations Agent Data Collector",
-            tech: ["C", "C++", "STL", "Multithreading", "Data Structures"],
-            description: "Designed an embedded data collector to gather real-time performance metrics. Optimized for low-overhead monitoring of system health and resource utilization.",
-            role: "System Engineer",
-        },
-        {
-            title: "Concurrent Web Server",
-            tech: ["C++", "Multithreading", "Socket Programming", "HTTP"],
-            description: "Built a multi-threaded HTTPS server implementing FIFO and SFF scheduling policies. Solved producer-consumer problems for efficient request handling.",
-            role: "Academic Project",
+            title: "Mini E-Commerce Backend System",
+            tech: ["Java", "Spring Boot", "MySQL", "REST APIs"],
+            description: "Developed backend services for product, cart, wishlist, and order workflows using REST APIs. Implemented server-side validation, business logic enforcement, and designed database schema for efficient relational mapping with modular services.",
+            role: "Personal Project",
         },
     ];
 
@@ -30,7 +24,7 @@ const Projects = () => {
                 <div className="text-center space-y-4">
                     <h2 className="text-3xl md:text-4xl font-bold">Featured Projects</h2>
                     <p className="text-zinc-400 max-w-2xl mx-auto">
-                        Highlighting complex backend systems and reliable infrastructure solutions I've architected.
+                        Backend projects showcasing REST API design, authentication, and database modeling with Spring Boot.
                     </p>
                 </div>
 
